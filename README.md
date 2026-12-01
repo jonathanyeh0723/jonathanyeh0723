@@ -45,7 +45,7 @@ Completed all 16 certifications required for the Golden Kubestronaut designation
 
 - [CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) · [CKAD](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) · [CKS](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) · [KCNA](https://www.credly.com/badges/b724070d-5889-4bc3-beae-9ba4c8d94f3c) · [KCSA](https://www.credly.com/badges/30dc9214-1554-4004-b1fd-a918a3ea5deb)
 - [Kubestronaut badge](https://www.credly.com/badges/e4de2761-6d44-4198-8f53-1c45010ac207)
-- [Golden Kubestronaut badges](https://www.credly.com/badges/11bf073d-3567-4c19-8b9b-7d34951bc1d7)
+- [Golden Kubestronaut badge](https://www.credly.com/badges/11bf073d-3567-4c19-8b9b-7d34951bc1d7)
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
