@@ -54,7 +54,7 @@ Completed all 16 certifications required for the Golden Kubestronaut designation
 - [TensorFlow Developer](https://www.tensorflow.org/certificate)
 - [OpenCV Deep Learning with TensorFlow and Keras](https://opencv.org/courses/) — Honorable Certificate
 - AWS Certified AI Practitioner
-- AWS Certified Machine Learning Engineer – Associate
+- [AWS Certified Machine Learning Engineer – Associate](https://www.credly.com/badges/f99ccba4-f24b-4a0c-9043-39ede3e2ce0b)
 - [AWS Certified Generative AI Developer – Professional](https://www.credly.com/badges/a21f589d-3cd7-4c1f-8d2e-64832bd2c410)
 
 ### 🐧 Infrastructure & Project Management
