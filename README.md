@@ -1,67 +1,104 @@
-# Hi there! I'm Jonathan :)👋
+# Hi there! I'm Jonathan :) 👋
 
 💞 Enjoy Life. Lifelong learner. 😊🗻🌍
 
-💡 Always learning. Always innovating. Let’s connect and build the future with AI & DevOps.
+💡 **Always learning. Always building. Always sharing.**
 
-🚀 AI | Generative AI | DevOps | MLOps | Edge AI
+🚀 **Edge AI | Generative AI | Agentic AI | Physical AI | Cloud Native | DevOps | MLOps**
 
-Passionate about AI-driven innovation, cloud-native DevOps, and MLOps automation - bridging the gap between cutting-edge AI models and scalable deployment. I thrive in fast-paced environments, leveraging Generative AI, Deep Learning, and DevOps best practices to support customer to build intelligent, production-ready solutions.
+Turning complex technologies into practical solutions that people can actually use.
 
-**Keep practicing to get into the habit of embracing VUCA (Volatility, Uncertainty, Complexity, Ambiguity).💪<br>
-Dedicating to advocate DIB (Diversity, Inclusion, Belonging)🌱**
+I'm a **Software Enabling & Optimization Engineer at [Intel](https://www.intel.com/)**, specializing in Edge AI, Agentic AI, Physical AI, AI workload optimization, and cloud-native technologies.
 
-## About me ...<br>
-Generative AI, DevOps | Technical Trainer | Data Scientist | CNCF Kubestronaut: CKA, CKAD, CKS, KCNA, KCSA | RHCE | Edge AI & MLOps Professional | Certified TensorFlow Developer | OpenCV TF Honorable Certificate | PMP<br>
+I focus on bridging AI innovation with real-world deployment, helping customers and engineering teams build, optimize, and scale intelligent solutions across Intel CPU, GPU, and NPU architectures.
 
-:clap::clap::clap: **Certified ...**<br>
-[TensorFlow Developer](https://www.tensorflow.org/certificate), [OpenCV Deep Learning with TensorFlow and Keras](https://opencv.org/courses/)<br>
-[Intel® Edge AI Developer](https://www.intel.com/content/www/us/en/developer/tools/devcloud/edge/learn/certification.html), [Intel® Certified Developer-MLOps Professional
-](https://www.intel.com/content/www/us/en/developer/certification/mlops.html)<br>
-[CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/)|[CKAD](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/)|[CKS](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/)|[KCNA](https://www.credly.com/badges/b724070d-5889-4bc3-beae-9ba4c8d94f3c)|[KCSA](https://www.credly.com/badges/30dc9214-1554-4004-b1fd-a918a3ea5deb)|[Kubestronaut](https://www.credly.com/badges/e4de2761-6d44-4198-8f53-1c45010ac207)<br>
-[RHCE](https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux-8)<br>
-[PMP®](https://www.pmi.org/certifications/project-management-pmp#)<br>
-:clap::clap::clap: **Onward and Upward!**
+**Embrace VUCA (Volatility, Uncertainty, Complexity, Ambiguity) with curiosity, adaptability, and resilience. 💪**  
+**Advocate for DIB (Diversity, Inclusion, and Belonging). 🌱**
 
-:point_right:[View](https://www.credly.com/users/tung-chiang-yeh/badges) my earned badges from Credly👏✨
+## 👨‍💻 About Me
 
+- 💻 Software Enabling & Optimization Engineer at Intel
+- 🏆 CNCF Golden Kubestronaut
+- 🤖 AI enthusiast, hands-on engineer, and technical trainer
+- ☁️ Cloud-native and open-source technology enthusiast
+- 🌍 I love writing Python, exploring Linux, leveraging Docker, and orchestrating workloads with Kubernetes.
+- 🐱 Happily married and a cat lover, especially British Shorthairs.
 
-- :necktie: Senior DevOps/Python Software Engineer at [WPG Holdings](https://www.wpgholdings.com/)
-- :earth_americas: I love writing Python, playing Linux, leveraging Docker, deploying by using Kubernetes
-- :blush: Reported to be uxorious after marriage. Cat lover, especially for British Shorthair.
+## 🔆 What I Enjoy Doing
 
-Attempting to find some time to renew the existing repo with updated API…🍕
+- Solving complex technical challenges through hands-on engineering
+- Building, deploying, and optimizing AI workloads across heterogeneous computing architectures
+- Exploring Generative AI, Agentic AI, Computer Vision, and Physical AI
+- Helping customers and engineering teams adopt emerging technologies with confidence
+- Learning continuously and sharing knowledge with the community
 
-![ov_2023](./ov_2023_visualai_aigc.gif)
+## 🛠️ Core Expertise
 
+| Domain | Focus Areas |
+| --- | --- |
+| Artificial Intelligence | Generative AI, Agentic AI, Computer Vision, Deep Learning |
+| Edge AI & Optimization | OpenVINO, Model Optimization, CPU / GPU / NPU Acceleration |
+| Physical AI & Robotics | ROS 2, Vision-Language-Action Models (VLAs), Robotic AI |
+| Cloud Native | Kubernetes, Docker, Linux, CNCF Ecosystem |
+| DevOps & MLOps | CI/CD, Automation, AI Model Deployment |
+| Software Engineering | Python, API Integration, System Integration |
+| Technical Enablement | Customer Enablement, Technical Workshops, Solution Development |
 
-*Hobbies: Exercising, Reading, Journalizing, Meditating, Traveling..*
+## 🏆 Certifications & Achievements
 
-<!--
-**jonathanyeh0723/Jonathanyeh0723** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ☸️ CNCF Golden Kubestronaut
 
-Here are some ideas to get you started:
+Completed all 16 certifications required for the Golden Kubestronaut designation at the time of achievement.
 
-- :necktie: I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- [CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) · [CKAD](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) · [CKS](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) · [KCNA](https://www.credly.com/badges/b724070d-5889-4bc3-beae-9ba4c8d94f3c) · [KCSA](https://www.credly.com/badges/30dc9214-1554-4004-b1fd-a918a3ea5deb)
+- [Kubestronaut badge](https://www.credly.com/badges/e4de2761-6d44-4198-8f53-1c45010ac207)
+- [Explore all my earned badges on Credly](https://www.credly.com/users/tung-chiang-yeh/badges)
 
-#![](https://komarev.com/ghpvc/?username=jonathanyeh0723&label=visitors+🌍&style=plastic)
--->
+### 🤖 Artificial Intelligence & Machine Learning
 
-<!--
- <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jonathanyeh0723&theme=react&notebook&hide=jupyter%20notebook,HTML" />
-</a><a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=jonathanyeh0723&hide=contribs,prs&count_private=true&show_icons=true&theme=react" />
-</a>
--->
+- [Intel® Edge AI Developer](https://www.intel.com/content/www/us/en/developer/tools/devcloud/edge/learn/certification.html)
+- [Intel® Certified Developer – MLOps Professional](https://www.intel.com/content/www/us/en/developer/certification/mlops.html)
+- [TensorFlow Developer](https://www.tensorflow.org/certificate)
+- [OpenCV Deep Learning with TensorFlow and Keras](https://opencv.org/courses/) — Honorable Certificate
+- AWS Certified AI Practitioner
+- AWS Certified Machine Learning Engineer – Associate
+- AWS Certified Generative AI Developer – Professional
 
+### 🐧 Infrastructure & Project Management
 
+- [Red Hat Certified Engineer (RHCE)](https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux-8)
+- [Project Management Professional (PMP®)](https://www.pmi.org/certifications/project-management-pmp)
 
+👏 **Onward and Upward!**
 
+👉 [View my earned badges on Credly](https://www.credly.com/users/tung-chiang-yeh/badges)
+
+## 🚀 Always Exploring, Always Building
+
+Currently exploring:
+
+- Agentic AI & Multi-Agent Systems
+- Physical AI & Intelligent Robotics
+- Vision-Language Models (VLMs) & Vision-Language-Action Models (VLAs)
+- Heterogeneous AI Acceleration
+- Cloud-Native AI Infrastructure
+
+Always finding time to experiment, build new projects, and modernize existing repositories. 🍕
+
+![OpenVINO Visual AI and Generative AI](./ov_2023_visualai_aigc.gif)
+
+## 🌱 Beyond Technology
+
+Life is more than technology. I enjoy exercising, reading, journaling, meditating, traveling, and spending time with my family. 🐱
+
+**Stay curious. Keep learning. Enjoy the journey.**
+
+## 🤝 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/jonathanyeh-ai/) · [Credly](https://www.credly.com/users/tung-chiang-yeh/badges) · [GitHub](https://github.com/jonathanyeh0723)
+
+---
+
+💡 **Always learning. Always building. Always sharing.**
+
+*Views and opinions expressed here are my own and do not necessarily reflect those of my employer.*
