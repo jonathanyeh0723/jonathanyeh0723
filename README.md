@@ -8,13 +8,6 @@
 
 Turning complex technologies into practical solutions that people can actually use.
 
-I'm a **Software Enabling & Optimization Engineer at [Intel](https://www.intel.com/)**, specializing in Edge AI, Agentic AI, Physical AI, AI workload optimization, and cloud-native technologies.
-
-I focus on bridging AI innovation with real-world deployment, helping customers and engineering teams build, optimize, and scale intelligent solutions across Intel CPU, GPU, and NPU architectures.
-
-**Embrace VUCA (Volatility, Uncertainty, Complexity, Ambiguity) with curiosity, adaptability, and resilience. 💪**  
-**Advocate for DIB (Diversity, Inclusion, and Belonging). 🌱**
-
 ## 👨‍💻 About Me
 
 - 💻 Software Enabling & Optimization Engineer at Intel
